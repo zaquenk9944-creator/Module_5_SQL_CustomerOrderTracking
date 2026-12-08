@@ -1,0 +1,4 @@
+
+CREATE DATABASE CustomerOrderTracking;
+GO
+
